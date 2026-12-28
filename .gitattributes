@@ -1,0 +1,3 @@
+# Bash cannot run scripts with Windows line endings on Linux or macOS
+*.sh text eol=lf
+schedule.txt text eol=lf
